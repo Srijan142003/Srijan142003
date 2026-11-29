@@ -131,12 +131,12 @@ Engineered a complete multi-digit handwritten OCR inference engine and HTTP web 
 ## 📊 GitHub Activity & Metrics
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Srijan142003&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Srijan's GitHub Stats"/>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Srijan142003&show_icons=true&theme=tokyonight&hide_border=true" alt="Srijan's GitHub Stats"/>
   <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srijan142003&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Srijan142003&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+  <img src="https://streak-stats.demolab.com?user=Srijan142003&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
