@@ -2,9 +2,8 @@
 
 # Hi, I'm Srijan Kundu! 👋
 
-<a href=https://git.io/typing-svg>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=750&lines=B.Tech+in+Computer+Science+%26+Engineering+%7C+KIIT;Building+Zero-Dependency+ML+Inference+in+Pure+Rust;Computer+Vision%2C+Agentic+AI+%26+Backend+Systems;Self-Hosted+Infrastructure+%26+Linux+Kernel+Tuning" alt="Typing SVG" />
-</a>
+**B.Tech in Computer Science & Engineering · KIIT Deemed to be University**  
+*Pure-Rust ML Inference · Computer Vision · Agentic AI & Backend Systems*
 
 <p align="center">
   <a href="https://www.linkedin.com/in/srijan-kundu-1355231a6/">
@@ -17,7 +16,6 @@
 </p>
 
 </div>
-
 ---
 
 ## 👨‍💻 About Me
