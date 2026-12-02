@@ -23,7 +23,7 @@
 
 - 🎓 **Computer Science & Engineering Graduate** from **KIIT Deemed to be University**, Bhubaneswar, India.
 - ⚙️ Passionate about **Machine Learning**, **Computer Vision**, and **low-overhead systems programming**—bridging the gap between Python research models and zero-dependency native execution.
-- 🚀 Experienced in building and deploying end-to-end AI applications across **healthcare**, **legal-tech**, and **self-hosted containerized environments**.
+- 🚀 Experienced in building and deploying end-to-end AI applications across **healthcare** and **self-hosted containerized environments**.
 
 ---
 
@@ -85,19 +85,6 @@ Engineered a complete multi-digit handwritten OCR inference engine and HTTP web 
 - Integrated directly into a collaborative healthcare application to turn handwritten clinical notes into structured, searchable patient data.
 
 ![OCR Demo](https://github.com/user-attachments/assets/b04dd5e2-72f2-4b9d-9ca1-181191f24702)
-
----
-
-## 📦 Pinned & Active Repositories
-
-<div align="center">
-  <a href="https://github.com/Srijan142003/OCR-v05">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Srijan142003&repo=OCR-v05&theme=tokyonight&hide_border=true&description_lines_count=3&v=1" alt="OCR-v05 Card" />
-  </a>
-  <a href="https://github.com/Srijan142003/OCR-v04">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Srijan142003&repo=OCR-v04&theme=tokyonight&hide_border=true&description_lines_count=3" alt="OCR-v04 Card" />
-  </a>
-</div>
 
 ---
 
