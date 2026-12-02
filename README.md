@@ -23,7 +23,7 @@
 
 - 🎓 **Computer Science & Engineering Graduate** from **KIIT Deemed to be University**, Bhubaneswar, India.
 - ⚙️ Passionate about **Machine Learning**, **Computer Vision**, and **low-overhead systems programming**—bridging the gap between Python research models and zero-dependency native execution.
-- 🚀 Experienced in building and deploying end-to-end AI applications across **healthcare** and **self-hosted containerized environments**.
+- 🚀 Experienced in building and deploying end-to-end AI applications across **healthcare**, **legal-tech**, and **self-hosted containerized environments**.
 
 ---
 
