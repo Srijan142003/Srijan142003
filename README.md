@@ -23,13 +23,37 @@
 
 - 🎓 **Computer Science & Engineering Graduate** from **KIIT Deemed to be University**, Bhubaneswar, India.
 - ⚙️ Passionate about **Machine Learning**, **Computer Vision**, and **low-overhead systems programming**—bridging the gap between Python research models and zero-dependency native execution.
-- 🚀 Experienced in building and deploying end-to-end AI applications across **healthcare**, **legal-tech**, and **self-hosted containerized environments**.
+- 🚀 Experienced in building and deploying end-to-end AI applications across **healthcare** and **self-hosted containerized environments**.
 
 ---
 
 ## 🏆 Featured Engineering & Interactive Architecture
 
-### 1. 🦀 Pure-Rust Zero-Dependency CNN OCR Engine (`OCR-v04`)
+### 1. 🦀 Pure-Rust Zero-Dependency CRNN-BiGRU-CTC OCR Engine (`OCR-v05`)
+> **From PyTorch sequence training to standalone native Rust execution—zero external crates required.**
+
+Engineered an end-to-end optical character recognition engine and multi-threaded HTTP web scanner written strictly in Rust's standard library (`std`-only, Rust 2024 edition) capable of recognizing alphanumeric text, symbols, and math expressions without heavy ML runtime dependencies.
+
+<details>
+<summary><b>🔍 Click to inspect the CRNN-BiGRU-CTC & Pure-Rust Inference Pipeline</b></summary>
+<br>
+
+- **Sequence Recognition Architecture:** Trained a **CRNN + BiGRU + CTC** model in PyTorch across synthetic and EMNIST datasets, reaching **3.57% validation CER** (`0.1208` CTC loss).
+- **BatchNorm-Fused Binary Export:** Folded BatchNorm parameters directly into Conv2D weights and exported a compact **6.58 MB** float32 binary (`model_weights.bin`) verified for numerical parity against NumPy/PyTorch.
+- **Zero-Dependency Native Execution:** Implemented Conv2D, MaxPool, Bidirectional GRU gates, and greedy CTC decoding from scratch in Rust `std`, cutting CPU inference latency from ~1,917 ms to **~279 ms** (~6.9× speedup).
+- **Raw Socket Web Scanner:** Built a multi-threaded `std::net::TcpListener` server serving an interactive HTML5 canvas and mobile camera capture interface over LAN.
+
+</details>
+
+<p align="left">
+  <a href="https://github.com/Srijan142003/OCR-v05">
+    <img src="https://img.shields.io/badge/View_Source-OCR--v05-orange?style=flat-square&logo=rust" alt="OCR-v05"/>
+  </a>
+</p>
+
+---
+
+### 2. 🔢 Pure-Rust Zero-Dependency CNN OCR Engine (`OCR-v04`)
 > **From Python/Keras training to standalone native binary execution—zero external crates required.**
 
 Engineered a complete multi-digit handwritten OCR inference engine and HTTP web scanner written strictly in Rust's standard library (`std`-only, Rust 2024 edition), eliminating heavy ML runtime dependencies.
@@ -56,29 +80,11 @@ Engineered a complete multi-digit handwritten OCR inference engine and HTTP web 
 
 ---
 
-### 2. 🏥 Medical Prescription & Report OCR System
+### 3. 🏥 Medical Prescription & Report OCR System
 - Developed an **OpenCV + TensorFlow** document extraction and summarization pipeline designed to parse unstructured medical prescriptions and diagnostic reports.
 - Integrated directly into a collaborative healthcare application to turn handwritten clinical notes into structured, searchable patient data.
 
 ![OCR Demo](https://github.com/user-attachments/assets/b04dd5e2-72f2-4b9d-9ca1-181191f24702)
-
----
-
-### 3. ⚖️ AI Legal-Tech Platforms (`dharma-nyaya` & `nyay-mitra`)
-- Architected and deployed full-stack legal assistance and document analysis web applications with automated CI/CD workflows across **Render** and **Vercel**.
-
----
-
-## 📦 Pinned & Active Repositories
-
-<div align="center">
-  <a href="https://github.com/Srijan142003/OCR-v04">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Srijan142003&repo=OCR-v04&theme=tokyonight&hide_border=true" alt="OCR-v04 Card" />
-  </a>
-  <a href="https://github.com/Srijan142003/OCR-v03">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Srijan142003&repo=OCR-v03&theme=tokyonight&hide_border=true" alt="OCR-v03 Card" />
-  </a>
-</div>
 
 ---
 
@@ -101,6 +107,7 @@ Engineered a complete multi-digit handwritten OCR inference engine and HTTP web 
 <summary><b>🧠 Machine Learning & Computer Vision</b></summary>
 <br>
 <p align="left">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
   <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras"/>
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
