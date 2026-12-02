@@ -92,10 +92,10 @@ Engineered a complete multi-digit handwritten OCR inference engine and HTTP web 
 
 <div align="center">
   <a href="https://github.com/Srijan142003/OCR-v05">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Srijan142003&repo=OCR-v05&theme=tokyonight&hide_border=true" alt="OCR-v05 Card" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Srijan142003&repo=OCR-v05&theme=tokyonight&hide_border=true&description_lines_count=3&v=1" alt="OCR-v05 Card" />
   </a>
   <a href="https://github.com/Srijan142003/OCR-v04">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Srijan142003&repo=OCR-v04&theme=tokyonight&hide_border=true" alt="OCR-v04 Card" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Srijan142003&repo=OCR-v04&theme=tokyonight&hide_border=true&description_lines_count=3" alt="OCR-v04 Card" />
   </a>
 </div>
 
