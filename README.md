@@ -82,14 +82,6 @@ Engineered a complete multi-digit handwritten OCR inference engine and HTTP web 
 
 ---
 
-### 4. 🏥 Medical Prescription & Report OCR System
-- Developed an **OpenCV + TensorFlow** document extraction and summarization pipeline designed to parse unstructured medical prescriptions and diagnostic reports.
-- Integrated directly into a collaborative healthcare application to turn handwritten clinical notes into structured, searchable patient data.
-
-![OCR Demo](https://github.com/user-attachments/assets/b04dd5e2-72f2-4b9d-9ca1-181191f24702)
-
----
-
 ## 🛠️ Tech Stack & Tooling
 
 <details open>
