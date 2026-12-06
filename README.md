@@ -93,11 +93,11 @@ Engineered a complete multi-digit handwritten OCR inference engine and HTTP web 
 </details>
 
 <p align="left">
-  <a href="[https://github.com/Srijan142003/OCR-v04](https://github.com/Srijan142003/OCR-v04)">
-    <img src="[https://img.shields.io/badge/View_Source-OCR--v04-orange?style=flat-square&logo=rust](https://img.shields.io/badge/View_Source-OCR--v04-orange?style=flat-square&logo=rust)" alt="OCR-v04"/>
+  <a href="https://github.com/Srijan142003/OCR-v04">
+    <img src="https://img.shields.io/badge/View%20Source-OCR--v04-orange?style=flat-square&logo=rust" alt="View Source OCR-v04"/>
   </a>
-  <a href="[https://github.com/Srijan142003/OCR-v03](https://github.com/Srijan142003/OCR-v03)">
-    <img src="[https://img.shields.io/badge/Python_Prototype-OCR--v03-blue?style=flat-square&logo=python](https://img.shields.io/badge/Python_Prototype-OCR--v03-blue?style=flat-square&logo=python)" alt="OCR-v03"/>
+  <a href="https://github.com/Srijan142003/OCR-v03">
+    <img src="https://img.shields.io/badge/Python%20Prototype-OCR--v03-blue?style=flat-square&logo=python" alt="Python Prototype OCR-v03"/>
   </a>
 </p>
 
