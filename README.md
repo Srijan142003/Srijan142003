@@ -29,7 +29,7 @@
 
 ## 🏆 Featured Engineering & Interactive Architecture
 
-### 1. 🦀 End-to-End Rust 79-Class Handwriting & Math OCR Engine (`OCR-v06`)
+### 1. [🦀 End-to-End Rust 79-Class Handwriting & Math OCR Engine (`OCR-v06`)](https://github.com/Srijan142003/OCR-v06)
 > **From native CUDA GPU training in Burn 0.22 to a multi-word web & camera scanner—100% pure Rust, zero Python required.**
 
 Architected a modular 3-crate Rust workspace (`ocr-core`, `ocr-train`, `ocr-app`) powered by the **Burn 0.22** deep learning framework, supporting **79 character classes** (`0-9`, `A-Z`, `a-z`, and 17 math/punctuation symbols) with unified training and inference parity.
@@ -44,9 +44,15 @@ Architected a modular 3-crate Rust workspace (`ocr-core`, `ocr-train`, `ocr-app`
 
 </details>
 
+<p align="left">
+  <a href="https://github.com/Srijan142003/OCR-v06">
+    <img src="https://img.shields.io/badge/View_Source-OCR--v06-orange?style=flat-square&logo=rust" alt="OCR-v06"/>
+  </a>
+</p>
+
 ---
 
-### 2. 🦀 Pure-Rust Zero-Dependency CRNN-BiGRU-CTC OCR Engine (`OCR-v05`)
+### 2. [🦀 Pure-Rust Zero-Dependency CRNN-BiGRU-CTC OCR Engine (`OCR-v05`)](https://github.com/Srijan142003/OCR-v05)
 > **From PyTorch sequence training to standalone native Rust execution—zero external crates required.**
 
 Engineered an end-to-end optical character recognition engine and multi-threaded HTTP web scanner written strictly in Rust's standard library (`std`-only, Rust 2024 edition) capable of recognizing alphanumeric text, symbols, and math expressions without heavy ML runtime dependencies.
@@ -62,9 +68,15 @@ Engineered an end-to-end optical character recognition engine and multi-threaded
 
 </details>
 
+<p align="left">
+  <a href="https://github.com/Srijan142003/OCR-v05">
+    <img src="https://img.shields.io/badge/View_Source-OCR--v05-orange?style=flat-square&logo=rust" alt="OCR-v05"/>
+  </a>
+</p>
+
 ---
 
-### 3. 🔢 Pure-Rust Zero-Dependency CNN OCR Engine (`OCR-v04`)
+### 3. [🔢 Pure-Rust Zero-Dependency CNN OCR Engine (`OCR-v04`)](https://github.com/Srijan142003/OCR-v04)
 > **From Python/Keras training to standalone native binary execution—zero external crates required.**
 
 Engineered a complete multi-digit handwritten OCR inference engine and HTTP web scanner written strictly in Rust's standard library (`std`-only, Rust 2024 edition), eliminating heavy ML runtime dependencies.
@@ -79,6 +91,15 @@ Engineered a complete multi-digit handwritten OCR inference engine and HTTP web 
 - **Raw Socket Web Scanner:** Built a multi-threaded `std::net::TcpListener` server serving an interactive HTML5 canvas and mobile camera upload interface over LAN/cloud.
 
 </details>
+
+<p align="left">
+  <a href="[https://github.com/Srijan142003/OCR-v04](https://github.com/Srijan142003/OCR-v04)">
+    <img src="[https://img.shields.io/badge/View_Source-OCR--v04-orange?style=flat-square&logo=rust](https://img.shields.io/badge/View_Source-OCR--v04-orange?style=flat-square&logo=rust)" alt="OCR-v04"/>
+  </a>
+  <a href="[https://github.com/Srijan142003/OCR-v03](https://github.com/Srijan142003/OCR-v03)">
+    <img src="[https://img.shields.io/badge/Python_Prototype-OCR--v03-blue?style=flat-square&logo=python](https://img.shields.io/badge/Python_Prototype-OCR--v03-blue?style=flat-square&logo=python)" alt="OCR-v03"/>
+  </a>
+</p>
 
 ---
 
